@@ -410,6 +410,7 @@ match:
     |SANKO/Alien-SDL3-v3.4.20.tar.gz # -"-
     |SANKO/Alien-SDL3-v3\.4\.\d+\.tar\.gz # -"-
     |SANKO/SDL3-v0.0.6.tar.gz # -"-
+    |CJCOLLIER/Alien-LiteRT-0.014.tar.gz # generates extreme load on some systems
     )|XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 disabled: 1
 --- 
